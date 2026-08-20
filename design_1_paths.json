@@ -1,0 +1,26 @@
+{
+    "acc1": {
+        "ps": {
+            "mi": {
+                "port": 0,
+                "Description": "Stream In"
+            },
+            "si": {
+                "port": 0,
+                "Description": "Stream Out"
+            }
+        }
+    },
+    "acc2": {
+        "ps": {
+            "mi": {
+                "port": 0,
+                "Description": "Stream In"
+            },
+            "si": {
+                "port": 0,
+                "Description": "Stream Out"
+            }
+        }
+    }
+}
